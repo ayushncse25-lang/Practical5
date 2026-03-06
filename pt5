@@ -1,0 +1,70 @@
+<html>
+<head>
+<title> My Resume </title>
+<img src="c:\users\CClab\Downloads\ayush.jpeg" width="150" height="150" align="right">
+</head>
+
+<body bgcolor="skyblue">
+
+<h1 align="center"> My Resume </h1>
+
+<h2> Personal Information </h2>
+
+<p>
+<b>Name :</b> Ayush P Nair <br>
+</p>
+
+<p>
+<b>Email :</b> ayushpnair547@gmail.com
+</p>
+
+<h2> Hyperlinks </h2>
+
+<p>
+Visit my Github profile
+</p>
+
+<a href="https://github.com" target="_blank">Github</a>
+
+<h2> Skills </h2>
+
+<ul>
+<li> C++ Programming </li>
+<li> HTML5 </li>
+<li> Problem Solving </li>
+<li> Basic Web Development </li>
+</ul>
+
+<h2> Education </h2>
+
+<table border="1">
+
+<tr>
+<th> Qualification </th>
+<th> Institute </th>
+<th> Year </th>
+<th> Percentage </th>
+</tr>
+
+<tr>
+<td> SSC </td>
+<td> KV OFAJ Nagpur </td>
+<td> 2023 </td>
+<td> 87% </td>
+</tr>
+
+<tr>
+<td> HSC </td>
+<td> St. Xavier High School MTRC Nagpur </td>
+<td> 2025 </td>
+<td> 81% </td>
+</tr>
+
+</table>
+
+<h3> Number = 9503218187 </h3>
+
+<h5 align="right"> Sign </h5>
+
+</body>
+</html>
